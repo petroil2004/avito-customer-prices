@@ -1,0 +1,19 @@
+# The assignment data and submission stay local.
+*.csv
+*.csv.pending
+*.jsonl
+Данные_для_кандидатов/
+
+# Local weights, caches and Python environments.
+.cache/
+.cache-avito/
+*.npz
+*.pt
+*.bin
+*.safetensors
+.venv/
+.venv-mlx/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+catboost_info/
